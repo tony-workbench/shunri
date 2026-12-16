@@ -1,0 +1,10 @@
+.context/
+.local-data/
+.env
+node_modules/
+*.log
+# Per-machine preview launch config (absolute paths, session scratchpads)
+.claude/launch.json
+# AI coding skills are installed per machine, not kept in the repo
+/.agents/
+/.claude/skills/
